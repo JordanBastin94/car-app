@@ -1,0 +1,34 @@
+img {
+    width : 500px
+}
+
+li{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    width: 45%;
+}
+
+p{
+    font-size: 1.5rem;
+}
+
+.description-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+span{
+    text-decoration: underline;
+}
+
+button{
+    width: 200px;
+    margin: 5px;
+}
+
+ul{
+    display: flex;
+    flex-wrap: wrap;
+}

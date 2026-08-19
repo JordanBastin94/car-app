@@ -1,0 +1,27 @@
+<h1>Liste des voitures disponibles</h1>
+    <input type="text" placeholder="recherche par marque" [(ngModel)]="brandToSearch" (keyup)="search()">
+    <input type="text" placeholder="recherche par modèle" [(ngModel)]="modelToSearch" (keyup)="search()">
+<ul>
+    @for (car of carslist(); track car) {
+        <li class="card">
+            <img [src]="car.imageUrl">
+            <div class="description-card">
+                <div>
+                    <p><span>Marque :</span> {{car.brand}}</p>
+                    <p><span>Modèle :</span> {{car.model}}</p>
+                    <p><span>Couleur :</span> {{car.color}}</p>
+                    <p><span>Puissance :</span> {{car.power}} cv</p>
+                </div>
+                <div class="description-card">
+                    @if (isConnected()) {
+                        <button (click)="navigateToUpdate(car.id)">Mettre à jour</button>
+                    }
+                    
+                    <button (click)="navigateToDetails(car.id)">Details</button>
+                    <button (click)="removeCar(car.id)">Supprimer</button>
+                </div>
+                
+            </div>            
+        </li>
+    }
+</ul>

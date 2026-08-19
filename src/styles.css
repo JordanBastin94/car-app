@@ -1,3 +1,32 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+.card{
+    border: solid 1px grey;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+}
+
+button{
+    border: solid 1px grey;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: cadetblue;
+}
+
+button:hover{
+    background-color: rgba(95, 158, 160, 0.575);
+}
+
+input[type="text"], input[type="number"]{
+    border: solid 1px grey;
+    margin: 5px;
+}
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}

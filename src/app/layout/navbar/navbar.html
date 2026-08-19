@@ -1,0 +1,17 @@
+<nav>
+    <a routerLink="">Acceuil</a>
+    <a routerLink="/listcar">Liste des voitures</a>
+    @if (isLoggedNav()) {
+        <a routerLink="/addcar">Ajouter une nouvelle voiture</a>
+    }
+    
+    @if (!isLoggedNav()) {
+        <a routerLink="/login">Login</a>
+    }
+    @else {
+        <button (click)="logout()">Logout</button>
+    }
+    
+    
+</nav>
+

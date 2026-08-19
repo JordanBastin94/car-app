@@ -1,0 +1,27 @@
+<p>login works!</p>
+
+
+<form [formGroup]="loginForm" (ngSubmit)="login()">
+    <div>
+        <label>Email : </label>
+        <input type="text" formControlName="email">
+        @if (loginForm.get('email')?.hasError('required') && loginForm.get('email')?.dirty) {
+            <p class="errorMsg">L'adresse mail est obligatoire !</p>
+        }
+        @if (loginForm.get('email')?.hasError('email') && loginForm.get('email')?.dirty) {
+            <p class="errorMsg">L'adresse mail n'est pas au bon format</p>
+        }
+    </div>
+    <div>
+        <label>Mot de passe : </label>
+        <input type="text" formControlName="password">
+        @if (loginForm.get('password')?.hasError('required') && loginForm.get('password')?.dirty) {
+            <p class="errorMsg">Le mot de passe est requis</p>
+        }
+        @if (loginForm.get('password')?.hasError('minlength') && loginForm.get('password')?.dirty) {
+            <p class="errorMsg">Le mot de passe doit contenir minimum 9 caractères</p>
+        }
+    </div>
+
+    <button>Login</button>
+</form>

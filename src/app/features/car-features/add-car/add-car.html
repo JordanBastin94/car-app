@@ -1,0 +1,56 @@
+<h1>Ajouter une voiture</h1>
+
+<!-- VERSION SANS FORMULAIRE -->
+
+<!-- <div class="card">
+    <div>
+        <label>Marque :</label>
+        <input type="text" [(ngModel)]="car.brand"/>
+    </div>
+    <div>
+        <label>Modèle :</label>
+        <input type="text" [(ngModel)]="car.model"/>
+    </div>
+    <div>
+        <label>Couleur :</label>
+        <input type="text" [(ngModel)]="car.color"/>
+    </div>
+   <div>
+        <label>Puissance :</label>
+        <input type="number" [(ngModel)]="car.power"/>
+   </div>
+    <div>
+        <label>Url de la photo :</label>
+        <input type="text" [(ngModel)]="car.imageUrl"/>
+    </div>
+    
+    <button (click)="addCar()">Ajouter</button>
+</div> -->
+
+
+<!-- VERSION AVEC FORMULAIRE -->
+
+<form [formGroup]="formUser" (ngSubmit)="addCar()">
+    <div>
+        <label>Marque :</label>
+        <input type="text" formControlName="brand"/>
+    </div>
+    <div>
+        <label>Modèle :</label>
+        <input type="text" formControlName="model"/>
+    </div>
+    <div>
+        <label>Couleur :</label>
+        <input type="text" formControlName="color"/>
+    </div>
+   <div>
+        <label>Puissance :</label>
+        <input type="number" formControlName="power"/>
+   </div>
+    <div>
+        <label>Url de la photo :</label>
+        <input type="text" formControlName="image"/>
+    </div>
+    
+    <button type="submit">Ajouter</button>
+</form>

@@ -1,0 +1,9 @@
+:host {
+    background-color: darkblue;
+}
+
+a{
+    color: white;
+    font-size: 1.8rem;
+    margin: 25px;
+}

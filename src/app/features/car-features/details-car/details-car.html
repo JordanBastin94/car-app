@@ -1,0 +1,13 @@
+@if (car) {
+    <div class="card">
+        <p>ID = {{car.id}}</p>
+        <p>Marque : {{car.brand}}</p>
+        <p>Modèle : {{car.model}}</p>
+        <p>Puissance : {{car.power}} cv</p>
+        <p>Couleur : {{car.color}}</p>
+        <img [src]="car.imageUrl" [alt]="car.model">
+    </div>
+}
+@else {
+    <p>véhicule indisponible</p>
+}
