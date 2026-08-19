@@ -1,32 +1,60 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-.card{
-    border: solid 1px grey;
-    border-radius: 20px;
-    padding: 20px;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 16px;
     margin: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-button{
-    border: solid 1px grey;
-    border-radius: 10px;
-    padding: 5px;
-    background-color: cadetblue;
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-button:hover{
-    background-color: rgba(95, 158, 160, 0.575);
-}
-
-input[type="text"], input[type="number"]{
-    border: solid 1px grey;
+input[type="text"],
+input[type="number"] {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
     margin: 5px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-h1{
-    text-align: center;
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #67c3c8;
+    box-shadow: 0 0 0 3px rgba(103, 195, 200, 0.2);
+}
+
+h1 {
     font-size: 2rem;
-    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    font-weight: 600;
+    letter-spacing: -0.3px;
 }

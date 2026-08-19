@@ -21,7 +21,7 @@ export class Login {
 
   constructor(){
     this.loginForm = this.fb.group({
-      email : ['admin@admin.com' , []],
+      email : ['admin@admin.com' , [Validators.required, Validators.email]],
       password : ['admin1234', [Validators.required,Validators.minLength(9)]]
     });
   }

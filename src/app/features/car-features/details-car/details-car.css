@@ -1,3 +1,33 @@
-img{ 
-    width: 800px;
+:host {
+    display: block;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.card img {
+    width: 60%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.car-info {
+    flex: 1;
+}
+
+.car-info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.car-info p {
+    font-size: 1.1rem;
+    margin: 15px 0;
 }
